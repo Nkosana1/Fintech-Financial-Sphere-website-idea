@@ -1,0 +1,290 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>WealthSphere | Smart Financial Solutions</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="nav-logo">
+                <i class="fas fa-chart-line"></i>
+                <span>WealthSphere</span>
+            </div>
+            <ul class="nav-menu">
+                <li><a href="#home" class="nav-link">Home</a></li>
+                <li><a href="#features" class="nav-link">Features</a></li>
+                <li><a href="#services" class="nav-link">Services</a></li>
+                <li><a href="#pricing" class="nav-link">Pricing</a></li>
+                <li><a href="#testimonials" class="nav-link">Testimonials</a></li>
+                <li><a href="#contact" class="nav-link">Contact</a></li>
+            </ul>
+            <div class="nav-buttons">
+                <button class="btn-login" id="loginBtn">Login</button>
+                <button class="btn-signup" id="signupBtn">Sign Up Free</button>
+            </div>
+            <div class="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="hero-container">
+            <div class="hero-content">
+                <h1>Revolutionize Your <span class="gradient-text">Financial Future</span></h1>
+                <p>AI-powered investment platform that helps you grow your wealth with smart, automated solutions. Join thousands of investors who trust WealthSphere.</p>
+                <div class="hero-buttons">
+                    <button class="btn-primary" id="startInvestingBtn">
+                        <i class="fas fa-rocket"></i>
+                        Start Investing
+                    </button>
+                    <button class="btn-secondary" id="watchDemoBtn">
+                        <i class="fas fa-play-circle"></i>
+                        Watch Demo
+                    </button>
+                </div>
+                <div class="hero-stats">
+                    <div class="stat">
+                        <h3>$2.1B+</h3>
+                        <p>Assets Managed</p>
+                    </div>
+                    <div class="stat">
+                        <h3>50K+</h3>
+                        <p>Happy Investors</p>
+                    </div>
+                    <div class="stat">
+                        <h3>98%</h3>
+                        <p>Success Rate</p>
+                    </div>
+                </div>
+            </div>
+            <div class="hero-image">
+                <div class="dashboard-preview">
+                    <div class="dashboard-header">
+                        <div class="dashboard-dots">
+                            <span></span>
+                            <span></span>
+                            <span></span>
+                        </div>
+                    </div>
+                    <div class="dashboard-content">
+                        <div class="chart-placeholder"></div>
+                        <div class="metrics">
+                            <div class="metric">
+                                <span>Portfolio Value</span>
+                                <strong>$45,678.90</strong>
+                            </div>
+                            <div class="metric">
+                                <span>Today's Gain</span>
+                                <strong class="positive">+$234.56</strong>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Features Section -->
+    <section id="features" class="features">
+        <div class="container">
+            <h2>Why Choose WealthSphere?</h2>
+            <p class="section-subtitle">Experience the future of personal finance with our cutting-edge features</p>
+            <div class="features-grid">
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-robot"></i>
+                    </div>
+                    <h3>AI Investment Advisor</h3>
+                    <p>Our advanced AI analyzes market trends and optimizes your portfolio 24/7 for maximum returns.</p>
+                    <button class="btn-feature">Learn More</button>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-shield-alt"></i>
+                    </div>
+                    <h3>Bank-Level Security</h3>
+                    <p>Military-grade encryption and multi-factor authentication to keep your investments safe.</p>
+                    <button class="btn-feature">Learn More</button>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-bolt"></i>
+                    </div>
+                    <h3>Instant Transactions</h3>
+                    <p>Execute trades and transfers in milliseconds with our high-speed trading infrastructure.</p>
+                    <button class="btn-feature">Learn More</button>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-chart-pie"></i>
+                    </div>
+                    <h3>Smart Portfolio</h3>
+                    <p>Diversify automatically across stocks, bonds, crypto, and real estate with one click.</p>
+                    <button class="btn-feature">Learn More</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section id="services" class="services">
+        <div class="container">
+            <h2>Our Premium Services</h2>
+            <div class="services-tabs">
+                <button class="tab-btn active" data-tab="investing">Automated Investing</button>
+                <button class="tab-btn" data-tab="crypto">Crypto Trading</button>
+                <button class="tab-btn" data-tab="retirement">Retirement Planning</button>
+                <button class="tab-btn" data-tab="wealth">Wealth Management</button>
+            </div>
+            <div class="tab-content active" id="investing">
+                <div class="service-content">
+                    <div class="service-text">
+                        <h3>Set & Forget Investing</h3>
+                        <p>Our automated investment platform does all the work for you. Just set your goals and risk tolerance, and watch your wealth grow.</p>
+                        <ul>
+                            <li><i class="fas fa-check"></i> Automated portfolio rebalancing</li>
+                            <li><i class="fas fa-check"></i> Tax-loss harvesting</li>
+                            <li><i class="fas fa-check"></i> Dividend reinvestment</li>
+                            <li><i class="fas fa-check"></i> Real-time performance tracking</li>
+                        </ul>
+                        <button class="btn-primary">Start Investing Now</button>
+                    </div>
+                    <div class="service-image">
+                        <div class="service-visual"></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="cta">
+        <div class="container">
+            <div class="cta-content">
+                <h2>Ready to Transform Your Financial Future?</h2>
+                <p>Join thousands of investors who are already growing their wealth with WealthSphere</p>
+                <div class="cta-buttons">
+                    <button class="btn-primary btn-large" id="ctaSignupBtn">
+                        <i class="fas fa-user-plus"></i>
+                        Create Account
+                    </button>
+                    <button class="btn-secondary btn-large" id="ctaDemoBtn">
+                        <i class="fas fa-calendar"></i>
+                        Book Demo
+                    </button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <div class="footer-logo">
+                        <i class="fas fa-chart-line"></i>
+                        <span>WealthSphere</span>
+                    </div>
+                    <p>Revolutionizing personal finance through AI-powered investment solutions.</p>
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-facebook"></i></a>
+                        <a href="#"><i class="fab fa-linkedin"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                    </div>
+                </div>
+                <div class="footer-section">
+                    <h4>Products</h4>
+                    <ul>
+                        <li><a href="#">Automated Investing</a></li>
+                        <li><a href="#">Crypto Trading</a></li>
+                        <li><a href="#">Retirement Planning</a></li>
+                        <li><a href="#">Wealth Management</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Company</h4>
+                    <ul>
+                        <li><a href="#">About Us</a></li>
+                        <li><a href="#">Careers</a></li>
+                        <li><a href="#">Press</a></li>
+                        <li><a href="#">Blog</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Support</h4>
+                    <ul>
+                        <li><a href="#">Help Center</a></li>
+                        <li><a href="#">Contact Us</a></li>
+                        <li><a href="#">Security</a></li>
+                        <li><a href="#">Privacy Policy</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Newsletter</h4>
+                    <p>Subscribe to get financial tips and updates</p>
+                    <div class="newsletter">
+                        <input type="email" placeholder="Enter your email">
+                        <button class="btn-primary">
+                            <i class="fas fa-paper-plane"></i>
+                        </button>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 WealthSphere. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Login Modal -->
+    <div class="modal" id="loginModal">
+        <div class="modal-content">
+            <span class="close">&times;</span>
+            <h2>Welcome Back</h2>
+            <form class="auth-form">
+                <input type="email" placeholder="Email Address" required>
+                <input type="password" placeholder="Password" required>
+                <button type="submit" class="btn-primary btn-full">Sign In</button>
+            </form>
+            <div class="auth-links">
+                <a href="#">Forgot Password?</a>
+                <p>Don't have an account? <a href="#" id="switchToSignup">Sign Up</a></p>
+            </div>
+        </div>
+    </div>
+
+    <!-- Signup Modal -->
+    <div class="modal" id="signupModal">
+        <div class="modal-content">
+            <span class="close">&times;</span>
+            <h2>Join WealthSphere</h2>
+            <form class="auth-form">
+                <input type="text" placeholder="Full Name" required>
+                <input type="email" placeholder="Email Address" required>
+                <input type="password" placeholder="Create Password" required>
+                <div class="form-check">
+                    <input type="checkbox" id="terms" required>
+                    <label for="terms">I agree to the Terms of Service and Privacy Policy</label>
+                </div>
+                <button type="submit" class="btn-primary btn-full">Create Account</button>
+            </form>
+            <div class="auth-links">
+                <p>Already have an account? <a href="#" id="switchToLogin">Sign In</a></p>
+            </div>
+        </div>
+    </div>
+
+    <script src="main.js"></script>
+</body>
+</html>
